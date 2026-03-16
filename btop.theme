@@ -1,20 +1,20 @@
 # Main background, empty for terminal default, need to be empty if you want transparent background
-theme[main_bg]="#001e49"
+theme[main_bg]=""
 
 # Main text color
 theme[main_fg]="#eef1d7"
 
 # Title color for boxes
-theme[title]="#4b64fd"
+theme[title]="#83f0f1"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#83f0f1"
+theme[hi_fg]="#4b64fd"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#3f74c0"
+theme[selected_bg]="#83f0f1"
 
 # Foreground color of selected item in processes box
-theme[selected_fg]="#eef1d7"
+theme[selected_fg]="#001e49"
 
 # Color of inactive/disabled text
 theme[inactive_fg]="#3f74c0"
@@ -23,48 +23,48 @@ theme[inactive_fg]="#3f74c0"
 theme[proc_misc]="#4b64fd"
 
 # Box outline and divider line color
-theme[cpu_box]="#5a9f72"
-theme[mem_box]="#5a9f72"
-theme[net_box]="#5a9f72"
-theme[proc_box]="#5a9f72"
+theme[cpu_box]="#1fb1a5"
+theme[mem_box]="#1fb1a5"
+theme[net_box]="#1fb1a5"
+theme[proc_box]="#1fb1a5"
 theme[div_line]="#3f74c0"
 
 # Gradient for all meters and graphs
-theme[temp_start]="#83f0f1"
-theme[temp_mid]="#1fb1a5"
-theme[temp_end]="#5a9f72"
+theme[temp_start]="#d2df6f"
+theme[temp_mid]="#fba571"
+theme[temp_end]="#c24e13"
 
 
 theme[cpu_start]="#83f0f1"
-theme[cpu_mid]="#1fb1a5"
-theme[cpu_end]="#5a9f72"
+theme[cpu_mid]="#d2df6f"
+theme[cpu_end]="#fba571"
 
 
-theme[free_start]="#1fb1a5"
-theme[free_mid]="#d2df6f"
-theme[free_end]="#d2df6f"
+theme[free_start]="#d2df6f"
+theme[free_mid]="#fba571"
+theme[free_end]="#c24e13"
 
 
 theme[cached_start]="#d2df6f"
-theme[cached_mid]="#d2df6f"
-theme[cached_end]="#d2df6f"
+theme[cached_mid]="#fba571"
+theme[cached_end]="#c24e13"
 
 
-theme[available_start]="#83f0f1"
-theme[available_mid]="#83f0f1"
-theme[available_end]="#83f0f1"
+theme[available_start]="#d2df6f"
+theme[available_mid]="#fba571"
+theme[available_end]="#c24e13"
 
 
-theme[used_start]="#5a9f72"
-theme[used_mid]="#5a9f72"
-theme[used_end]="#5a9f72"
+theme[used_start]="#d2df6f"
+theme[used_mid]="#fba571"
+theme[used_end]="#c24e13"
 
 
-theme[download_start]="#d2df6f"
-theme[download_mid]="#83f0f1"
-theme[download_end]="#1fb1a5"
+theme[download_start]="#3f74c0"
+theme[download_mid]="#1fb1a5"
+theme[download_end]="#83f0f1"
 
 
-theme[upload_start]="#d2df6f"
-theme[upload_mid]="#83f0f1"
-theme[upload_end]="#1fb1a5"
+theme[upload_start]="#3f74c0"
+theme[upload_mid]="#1fb1a5"
+theme[upload_end]="#83f0f1"
