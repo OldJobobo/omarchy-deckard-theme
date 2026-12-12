@@ -29,7 +29,7 @@ hl.config({
   },
   decoration = {
     rounding = 22,
-    rounding_power = 20,
+    rounding_power = 10,
     active_opacity = 0.93,
     inactive_opacity = 0.85,
     blur = {
